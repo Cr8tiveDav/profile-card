@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn-uicons.flaticon.com/2.6.0/uicons-brands/css/uicons-brands.css"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn-uicons.flaticon.com/2.6.0/uicons-regular-rounded/css/uicons-regular-rounded.css"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+
+    <title>HNG-14 | Profile Card</title>
+  </head>
+  <body>
+    <article data-testid="test-profile-card">
+      <header class="hero">
+        <div class="cover_bg">
+          <img src="assets/coverbg.jpg" alt="profile avatar" />
+        </div>
+        <figure class="profile_img" data-testid="test-user-avatar">
+          <img src="assets/selfie.png" alt="profile_picture" />
+        </figure>
+      </header>
+
+      <section class="intro">
+        <h2 data-testid="test-user-name" class="full-name">David Ezeike</h2>
+        <p class="title">Front-End Developer</p>
+
+        <div class="location">
+          <i class="fi fi-rr-marker icon"></i>
+          <span>Lagos State, Nigeria</span>
+        </div>
+        <div class="contact-info">
+          <i class="fi fi-rr-envelope email_icon icon"></i>
+          <span>davidezeike6@gmail.com</span>
+        </div>
+
+        <div class="bio">
+          <p data-testid="test-user-bio">
+            As a creative Front-End Developer, I'm dedicated to building
+            pixel-perfect, accessible, and high-performance web interfaces. With
+            a strong interest in full-stack development, I'm currently expanding
+            my niche on backend development.
+          </p>
+        </div>
+      </section>
+
+      <!-- Hobbies & Dislikes -->
+      <section class="personal-interests">
+        <div class="interest-group">
+          <h3>Hobbies</h3>
+          <ul data-testid="test-user-hobbies" class="tag-list">
+            <li>Coding</li>
+            <li>Gaming</li>
+            <li>Research</li>
+          </ul>
+        </div>
+
+        <div class="interest-group">
+          <h3>Dislikes</h3>
+          <ul data-testid="test-user-dislikes" class="tag-list">
+            <li>Noise</li>
+            <li>Procrastination</li>
+            <li>Inaccessible Design</li>
+          </ul>
+        </div>
+      </section>
+
+      <footer>
+        <div class="time-container">
+          <p>Current Time:</p>
+          <time
+            aria-live="polite"
+            class="timeMs"
+            data-testid="test-user-time"
+          ></time>
+        </div>
+
+        <!-- Social links -->
+        <ul class="socialLinks" data-testid="test-user-social-links">
+          <li>
+            <a
+              href="https://x.com/cr8tivedav"
+              data-testid="test-user-social-twitter"
+              target="_blank"
+              rel="noreferrer"
+              ><i class="fi fi-brands-twitter-alt icon"></i
+            ></a>
+          </li>
+          <li>
+            <a
+              href="https://linkedin.com/in/david-ezeike"
+              data-testid="test-user-social-linkedin"
+              target="_blank"
+              rel="noreferrer"
+              ><i class="fi fi-brands-linkedin icon"></i
+            ></a>
+          </li>
+          <li>
+            <a
+              href="https://www.facebook.com/profile.php?id=100009282315431"
+              data-testid="test-user-social-facebook"
+              target="_blank"
+              rel="noreferrer"
+              ><i class="fi fi-brands-facebook icon"></i
+            ></a>
+          </li>
+          <li>
+            <a
+              href="https://github.com/Cr8tiveDav"
+              data-testid="test-user-social-github"
+              target="_blank"
+              rel="noreferrer"
+              ><i class="fi fi-brands-github icon"></i
+            ></a>
+          </li>
+        </ul>
+      </footer>
+    </article>
+    <script src="script.js"></script>
+  </body>
+</html>
